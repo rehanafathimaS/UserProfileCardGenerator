@@ -26,3 +26,11 @@ A simple web application to create professional profile cards.
 
 ## Author
 Syed Rehana Fathima S
+
+## Live Demo
+
+[Click here to use the User Profile Card Generator](https://userprofilecardgenerator-m7qz.onrender.com)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/rehanafathimaS/UserProfileCardGenerator)
