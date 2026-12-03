@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Studio | Card Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <h1>PROFILE STUDIO</h1>
+        <p>Create your professional digital identity</p>
+    </header>
+
+    <main class="container">
+
+        <section class="form-section">
+            <h2>Create Your Profile</h2>
+            <p class="section-description">
+                Enter your details to generate your profile card.
+            </p>
+
+            <form id="profileForm" enctype="multipart/form-data">
+
+                <label for="profilePhoto">Profile Photo</label>
+                <input
+                    type="file"
+                    id="profilePhoto"
+                    name="profilePhoto"
+                    accept="image/png, image/jpeg, image/webp"
+                >
+                <small>JPG, PNG or WEBP (maximum 2 MB)</small>
+
+                <label for="name">Full Name *</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="title">Professional Title *</label>
+                <input
+                    type="text"
+                    id="title"
+                    name="title"
+                    placeholder="Example: Full Stack Developer"
+                    required
+                >
+
+                <label for="bio">About Me *</label>
+                <textarea
+                    id="bio"
+                    name="bio"
+                    placeholder="Write something about yourself"
+                    required
+                ></textarea>
+
+                <label for="skills">Technical Skills *</label>
+                <input
+                    type="text"
+                    id="skills"
+                    name="skills"
+                    placeholder="HTML, CSS, JavaScript, Python"
+                    required
+                >
+
+                <label for="linkedin">LinkedIn URL</label>
+                <input
+                    type="url"
+                    id="linkedin"
+                    name="linkedin"
+                    placeholder="https://linkedin.com/in/your-profile"
+                >
+
+                <label for="github">GitHub URL</label>
+                <input
+                    type="url"
+                    id="github"
+                    name="github"
+                    placeholder="https://github.com/your-username"
+                >
+
+                <label for="portfolio">Portfolio Website</label>
+                <input
+                    type="url"
+                    id="portfolio"
+                    name="portfolio"
+                    placeholder="https://yourportfolio.com"
+                >
+
+                <button type="submit" id="generateBtn">
+                    Generate Profile Card
+                </button>
+
+            </form>
+        </section>
+
+        <section class="preview-section">
+           <h2>Your Profile Preview</h2>
+<p class="section-description">
+    Your generated professional profile card will appear here.
+</p>
+            <div id="profileContainer"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed with Profile Studio | Your Digital Identity</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
